@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/10/29 23:50:30.000.152,=C:\Users\Renato\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2025/10/29 23:52:00.000.577,C:\Users\Renato\Documents\Embarcadero\Studio\Projects\Project2.dproj=C:\Users\Renato\Documents\Embarcadero\Studio\Projects\Project2.dproj</Transaction>
+    <Transaction>2025/11/03 22:35:18.998,=C:\Users\Renato\Documents\Embarcadero\Studio\Projects\Unit4.pas</Transaction>
+    <Transaction>2025/11/03 22:35:39.564,C:\Users\Renato\bin\PythonETL_max\Unit4.pas=C:\Users\Renato\Documents\Embarcadero\Studio\Projects\Unit4.pas</Transaction>
+    <Transaction>2025/11/03 22:35:39.564,C:\Users\Renato\bin\PythonETL_max\Unit4.dfm=C:\Users\Renato\Documents\Embarcadero\Studio\Projects\Unit4.dfm</Transaction>
+    <Transaction>2025/11/03 22:35:43.088,C:\Users\Renato\bin\PythonETL_max\Project2.dproj=C:\Users\Renato\Documents\Embarcadero\Studio\Projects\Project2.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
